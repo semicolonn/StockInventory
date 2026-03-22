@@ -1,0 +1,15 @@
+transfer-> get the fields for insertion
+
+	CHECK IF USER got all QTY to transfer (STOCK IS =0)
+
+DELETE-> REMOVE the record from STOCK
+
+	OPERATION SUCCESS
+
+	CHECK IF THE USER got an assigned QTY
+	
+doOperation-> (gottenQty- MainQty in STOCK TABLE) (STOCK IS >0)
+UPDATE -> 	(STOCK TABLE)
+
+	OPERATION SUCCESS
+	
